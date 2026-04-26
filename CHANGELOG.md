@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2] unreleased
+
+### Fixed
+- Boot status line ("WiFi OK") now cleared before entering the clock loop.
+
+---
+
 ## [0.1.1] 2026-04-27
 
 ### Added

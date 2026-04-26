@@ -3,7 +3,7 @@
 #include <Arduino.h>
 
 // ── Firmware ──────────────────────────────────────────────────────────────────
-#define FW_VERSION  "0.1.1"
+#define FW_VERSION  "0.1.2"
 
 // ── Hardware pins (Waveshare ESP32-S3-Touch-LCD-7) ────────────────────────────
 namespace cfg {
